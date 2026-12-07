@@ -3,9 +3,6 @@ name: Build Hunter System APK
 on:
   push:
     branches: [main, master]
-    paths:
-      - 'HunterSystem-Android-Build-Ready.zip'
-      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 
 permissions:
